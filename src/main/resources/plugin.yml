@@ -1,0 +1,10 @@
+name: TicketSystem
+version: '3.6'
+main: com.padawan.ticketsystem.TicketSystemPlugin
+api-version: '1.21'
+author: Padawan
+description: Asynchronous SQLite-backed GUI ticket system.
+commands:
+  ticket:
+    description: Opens the support ticket menu.
+    permission: ticketsystem.use
